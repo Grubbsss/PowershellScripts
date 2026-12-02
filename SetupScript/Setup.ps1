@@ -1,4 +1,5 @@
 #Author: Joshua Grubbs
+#This script creates an automated process for certain tasks that are required after a fresh Windows OS installation. This includes resetting the default administrator password, updating a dell/lenovo computer and the OS, renaming the computer, etc. More tasks can be added by inserting new functions and updating the switch statement at the bottom of the file. 
 #Version 2.0
 
 Function Rename_Comp {
